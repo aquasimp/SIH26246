@@ -22,8 +22,8 @@ For manual runs and checks:
 
 ```bash
 python -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python -m pytest tests
+.venv/bin/pip install -r requirements.txt      # Windows: .venv\Scripts\pip
+.venv/bin/python -m pytest tests               # Windows: .venv\Scripts\python
 ```
 
 ```bash
@@ -34,12 +34,12 @@ npm run build
 
 ## Stack and pipeline
 
-- **Frontend:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, `d3-geo`, `topojson-client`, Playwright.
+- **Frontend:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, `d3-geo`, `topojson-client`, `@playwright/test`.
 - **Backend / ML:** FastAPI, SQLite (`data/kaushal_pulse.db`), pandas, NumPy, LightGBM, scikit-learn, PuLP (CBC solver).
 - **Forecasting code:** [ml/train_demand_model.py](ml/train_demand_model.py) trains the global lagged LightGBM model and saves `ml/model_artifacts/demand_model.pkl` (plus a duplicate copy at `models/demand_lightgbm.pkl`); [ml/predict.py](ml/predict.py) loads `ml/model_artifacts/demand_model.pkl` and blends it with ETS and Theta using inverse-WAPE weights. `ml/lightgbm_forecast.py` is an unused random-noise stub.
 - **Other entry points:** [docs/ARCHITECTURE_SPECIFICATION.md](docs/ARCHITECTURE_SPECIFICATION.md), [tests/test_gap_engine_boundaries.py](tests/test_gap_engine_boundaries.py).
 
-## Limitations
+## Data and runtime caveats
 
 - **Synthetic data only:** Both datasets in the repo—including `data/raw/sih_official_dummy_dataset.csv` / `.xlsx` (`data/sih_canonical_dataset.csv`, 16 pilot districts, 2022–2024) and `data/canonical_dataset.csv`—are synthetically generated.
 - **Offline fixture fallback:** [frontend/src/lib/apiProxy.ts](frontend/src/lib/apiProxy.ts) hardcodes `http://127.0.0.1:8000` with a 1200 ms timeout catch fallback. Because container networking and Vercel do not reach `127.0.0.1:8000`, Docker Compose and Vercel deployments serve `demoData.ts` / `scenarioEngine.ts` fixtures unless the proxy URL is configured.
