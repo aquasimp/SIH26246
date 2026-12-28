@@ -45,4 +45,4 @@ npm run build
 - **Offline fixture fallback:** [frontend/src/lib/apiProxy.ts](frontend/src/lib/apiProxy.ts) hardcodes `http://127.0.0.1:8000` with a 1200 ms timeout catch fallback. Because container networking and Vercel do not reach `127.0.0.1:8000`, Docker Compose and Vercel deployments serve `demoData.ts` / `scenarioEngine.ts` fixtures unless the proxy URL is configured.
 - **Model benchmark caveats:** In `ml/model_artifacts/metrics.json`, standalone LightGBM (7.11% WAPE at 6M) trails Theta (5.91%), Seasonal Naive (6.26%), and ETS (6.69%); the inverse-WAPE Tri-Model Ensemble Blend drives gains (3.46% WAPE at 12M). Separately, `ml/model_artifacts/out_of_sample_metrics.json` has no checked-in generator script.
 - **Backend defaults:** `backend/main.py` configures CORS with `allow_origins=["*"]` and `allow_credentials=True`, and `/api/model-health` and `ml/predict.py` keep hardcoded fallback metric/RMSE values when artifact files are missing.
-- **No license or CI:** No `LICENSE` file or GitHub Actions workflow is present yet.
+- **No CI:** No GitHub Actions workflow is configured. **License:** [Apache-2.0](LICENSE).
