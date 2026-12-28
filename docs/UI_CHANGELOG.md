@@ -5,7 +5,7 @@ Comprehensive Round 2 evolution transforming the platform into **KaushalYuva** (
 
 ---
 
-## Round 2 Enhancements (Master Specification `uiUX.md`)
+## Round 2 Enhancements (Historical specification `uiUX.md`, since removed)
 
 ### 1. Rebranding to KaushalYuva
 - **Identity & Nomenclature**:
