@@ -166,7 +166,7 @@ export default function RecommendationsPage() {
             <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-[var(--brand)]/15 text-[var(--brand)] border border-[var(--brand)]/30">
               {l('Government Decision Support Pipeline', 'सरकारी निर्णय सहायता पाइपलाइन')}
             </span>
-            <Provenance source="MSDE Verified Registry" />
+            <Provenance source="Synthetic pilot data" />
           </div>
           <h1 className="page-title-editorial">
             {language !== 'en' ? (
@@ -397,8 +397,8 @@ export default function RecommendationsPage() {
                         : 'bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/25'
                     }`}>
                       {rec.id.includes('01')
-                        ? (l('MSDE Verified · LP Solver Output', 'MSDE सत्यापित · LP सॉल्वर आउटपुट'))
-                        : (l('MSDE Policy Brief · Ensemble Model', 'MSDE नीति संक्षिप्त · पहनावा मॉडल'))}
+                        ? (l('Synthetic data · model scenario', 'कृत्रिम डेटा · मॉडल परिदृश्य'))
+                        : (l('Demo policy brief · Ensemble Model', 'MSDE नीति संक्षिप्त · पहनावा मॉडल'))}
                     </span>
                     <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
                       {forecastHorizon} {l('Horizon', 'अवधि')}

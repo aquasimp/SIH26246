@@ -60,7 +60,7 @@ export default function MethodologyPage() {
             <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-[var(--brand)]/15 text-[var(--brand)] border border-[var(--brand)]/30">
               {l('Technical & Mathematical Specification', 'तकनीकी एवं गणितीय विनिर्देश')}
             </span>
-            <Provenance source="Official SIH Audit Standard" />
+            <Provenance source="Synthetic pilot data" />
           </div>
           <h1 className="page-title-editorial">
             {language !== 'en' ? (
@@ -480,7 +480,7 @@ export default function MethodologyPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
               <div className="p-4 rounded-2xl glass border border-[var(--border)] space-y-2">
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-blue-500/15 text-blue-600 dark:text-blue-400 border border-blue-500/30">
-                  Official SIH Canonical
+                  SIH prototype
                 </span>
                 <h3 className="text-sm font-bold text-[var(--text)]">
                   {l('Standardized Taxonomies', 'मानकीकृत वर्गीकरण')}
@@ -492,13 +492,13 @@ export default function MethodologyPage() {
 
               <div className="p-4 rounded-2xl glass border border-[var(--border)] space-y-2">
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30">
-                  MSDE Evaluation Dataset
+                  Synthetic pilot data
                 </span>
                 <h3 className="text-sm font-bold text-[var(--text)]">
                   {l('Benchmark Evaluation Dataset', 'बेंचमार्क मूल्यांकन डेटासेट')}
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                  {l('The 8,704-row canonical evaluation dataset. In production MSDE deployment, this is connected to authenticated NCS & SIDH live API feeds.', '8,704 पंक्तियों का आधिकारिक MSDE मूल्यांकन डेटासेट। उत्पाद वातावरण में NCS एवं SIDH लाइव API कनेक्टर्स से स्वतः जुड़ेगा।')}
+                  {l('These 8,704 synthetic records model a training pipeline. The demo has no live NCS or SIDH connection.', 'इस डेमो में 8,704 कृत्रिम रिकॉर्ड हैं। इसका NCS या SIDH से कोई लाइव कनेक्शन नहीं है।')}
                 </p>
               </div>
 

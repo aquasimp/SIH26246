@@ -105,12 +105,12 @@ export default function AlertsPage() {
 
       <FilterBar />
 
-      {/* Official Dataset Early Warning Intelligence Banner */}
+      {/* Pilot Dataset Early Warning Intelligence Banner */}
       <div className="p-4 rounded-2xl glass border border-[var(--border-strong)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
         <div className="space-y-1">
           <div className="flex items-center gap-2 flex-wrap">
             <span className="px-2 py-0.5 rounded text-[10px] font-extrabold uppercase bg-[var(--brand)] text-white tracking-wider font-mono">
-              {l('MSDE Labour Registry Scan', 'MSDE श्रम रजिस्ट्री स्कैन')}
+              {l('Synthetic pilot data Scan', 'MSDE श्रम रजिस्ट्री स्कैन')}
             </span>
             <span className="font-bold text-[var(--text)]">
               {l('35 Active Anomalies Detected across 16 Districts', '16 जिलों में 35 सक्रिय विसंगतियां पाई गईं')}
@@ -119,11 +119,11 @@ export default function AlertsPage() {
           <p className="text-[var(--text-muted)] text-[11px] leading-relaxed">
             {language === 'en' ? (
               <>
-                Of the 6 algorithmic alert categories, <strong>4 categories fire on the official dataset</strong>: <strong>1 Persistent Severe Shortage</strong> (Gorakhpur Solar PV Installer with 3/3 periods at Gap Score 94), <strong>1 Critical Emerging Shortage</strong> (Drone Maintenance in Rajkot), <strong>30 Capacity Inefficiencies</strong> (physical training seats &gt; 2.0× demand, ranked by wasted seats), and <strong>3 Skill Obsolescence Risks</strong> (legacy garments &amp; HVAC). The top prioritized alerts are surfaced below.
+                Of the 6 algorithmic alert categories, <strong>4 categories fire on the synthetic dataset</strong>: <strong>1 Persistent Severe Shortage</strong> (Gorakhpur Solar PV Installer with 3/3 periods at Gap Score 94), <strong>1 Critical Emerging Shortage</strong> (Drone Maintenance in Rajkot), <strong>30 Capacity Inefficiencies</strong> (physical training seats &gt; 2.0× demand, ranked by wasted seats), and <strong>3 Skill Obsolescence Risks</strong> (legacy garments &amp; HVAC). The top prioritized alerts are surfaced below.
               </>
             ) : (
               <>
-                {l('Of the 6 algorithmic alert categories, 4 categories fire on the official dataset: 1 Persistent Severe Shortage (Gorakhpur Solar PV Installer with 3/3 periods at Gap Score 94), 1 Critical Emerging Shortage (Drone Maintenance in Rajkot), 30 Capacity Inefficiencies (physical training seats > 2.0x demand), and 3 Skill Obsolescence Risks (legacy garments & HVAC). The top prioritized alerts are surfaced below.', '6 एल्गोरिद्मिक अलर्ट श्रेणियों में से 4 श्रेणियां आधिकारिक डेटासेट पर ट्रिगर होती हैं: 1 सतत गंभीर कमी (गोरखपुर सोलर पीवी इंस्टॉलर, अंतर स्कोर 94 पर 3/3 अवधियां), 1 महत्वपूर्ण उभरती कमी (राजकोट में ड्रोन रखरखाव), 30 क्षमता अक्षमताएं (भौतिक प्रशिक्षण सीटें मांग से 2.0 गुना अधिक), और 3 कौशल अप्रचलन जोखिम (पारंपरिक वस्त्र व एचवीएसी)। शीर्ष प्राथमिकता वाले अलर्ट नीचे प्रदर्शित हैं।')}
+                {l('Of the 6 algorithmic alert categories, 4 categories fire on the synthetic dataset: 1 Persistent Severe Shortage (Gorakhpur Solar PV Installer with 3/3 periods at Gap Score 94), 1 Critical Emerging Shortage (Drone Maintenance in Rajkot), 30 Capacity Inefficiencies (physical training seats > 2.0x demand), and 3 Skill Obsolescence Risks (legacy garments & HVAC). The top prioritized alerts are surfaced below.', '6 एल्गोरिद्मिक अलर्ट श्रेणियों में से 4 श्रेणियां कृत्रिम डेटासेट पर ट्रिगर होती हैं: 1 सतत गंभीर कमी (गोरखपुर सोलर पीवी इंस्टॉलर, अंतर स्कोर 94 पर 3/3 अवधियां), 1 महत्वपूर्ण उभरती कमी (राजकोट में ड्रोन रखरखाव), 30 क्षमता अक्षमताएं (भौतिक प्रशिक्षण सीटें मांग से 2.0 गुना अधिक), और 3 कौशल अप्रचलन जोखिम (पारंपरिक वस्त्र व एचवीएसी)। शीर्ष प्राथमिकता वाले अलर्ट नीचे प्रदर्शित हैं।')}
               </>
             )}
           </p>

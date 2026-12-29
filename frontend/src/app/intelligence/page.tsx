@@ -140,7 +140,7 @@ export default function LabourIntelligencePage() {
               {activeOcc.employerCount}
             </div>
             <div className="text-xs text-[var(--brand-secondary)] font-semibold mt-0.5">
-              {l('Verified Hiring Organisations', 'सत्यापित भर्ती संगठन')}
+              {l('Simulated employers', 'काल्पनिक नियोक्ता')}
             </div>
           </div>
           <span className="text-[10px] text-[var(--text-faint)]">

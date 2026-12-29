@@ -201,7 +201,7 @@ function ScenarioStudioContent() {
             <span className="px-2.5 py-0.5 rounded-full text-xs font-bold uppercase bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30">
               {l('Interactive Policy Sandbox', 'इंटरैक्टिव नीति सैंडबॉक्स')}
             </span>
-            <Provenance source="MSDE Verified Registry" />
+            <Provenance source="Synthetic pilot data" />
           </div>
           <h1 className="page-title-editorial">
             {language !== 'en' ? (
@@ -213,7 +213,7 @@ function ScenarioStudioContent() {
             )}
           </h1>
           <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1 max-w-2xl leading-relaxed">
-            {l('Test policy decisions before real-world capital deployment. Simulate seat shifts, demand shocks, greenfield labs, and candidate mobility under LP non-depletion constraints.', 'वास्तविक पूंजी आवंटन से पहले नीतिगत निर्णयों का परीक्षण करें। LP गैर-रिक्तीकरण प्रतिबंधों के तहत सीट स्थानांतरण, मांग झटके, नए प्रयोगशाला केंद्र और उम्मीदवार गतिशीलता का अनुकरण करें।')}
+            {l('This browser simulation uses synthetic data. Change the donor limit to see how many seats can move without creating a new shortage.', 'यह ब्राउज़र सिमुलेशन कृत्रिम डेटा का उपयोग करता है। दाता की सीमा बदलकर देखें कि नई कमी पैदा किए बिना कितनी सीटें स्थानांतरित हो सकती हैं।')}
           </p>
         </div>
 
@@ -851,33 +851,33 @@ function ScenarioStudioContent() {
             </div>
           )}
 
-          {/* Real Donor Analysis Callout (§4.1, §6.4) */}
+          {/* Simulated donor comparison (§4.1, §6.4) */}
           <div className="p-4 rounded-2xl glass border border-[var(--border)] text-xs space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-[var(--text)] uppercase text-[10px] tracking-wider font-mono">
-                {l('Real Donor Analysis (District & State Scan — MSDE Verified Registry)', 'वास्तविक दाता विश्लेषण (ज़िला एवं राज्य स्कैन — MSDE सत्यापित रजिस्ट्री)')}
+                {l('Donor comparison across the pilot districts', 'पायलट जिलों में दाताओं की तुलना')}
               </span>
-              <Provenance source="MSDE Verified Registry" />
+              <Provenance source="Synthetic pilot data" />
             </div>
             <p className="text-[var(--text-muted)] leading-relaxed text-[11px]">
               {language === 'en' ? (
                 <>
-                  A complete scan of all trades in Gorakhpur and across Uttar Pradesh confirms that <strong>zero trades feature effective supply exceeding 1.2× demand</strong>. Kanpur Nagar Retail is highest at 1.19×, followed by Gorakhpur Retail at 1.06× (demand 380, effective supply 404, surplus +24 candidates).
+                  In the synthetic Uttar Pradesh sample, <strong>zero trades feature effective supply exceeding 1.2× demand</strong>. Kanpur Nagar Retail is highest at 1.19×, followed by Gorakhpur Retail at 1.06× (demand 380, effective supply 404, surplus +24 candidates).
                 </>
               ) : (
                 <>
-                  {l('A complete scan of all trades in Gorakhpur and across Uttar Pradesh confirms that zero trades feature effective supply exceeding 1.2x demand.', 'गोरखपुर और पूरे उत्तर प्रदेश में सभी व्यवसायों के पूर्ण स्कैन से पुष्टि होती है कि ')} <strong>{l('zero trades feature effective supply exceeding 1.2× demand', 'शून्य व्यवसायों में प्रभावी आपूर्ति मांग के 1.2× से अधिक है')}</strong>. {l('Kanpur Nagar Retail is highest at 1.19×, followed by Gorakhpur Retail at 1.06× (demand 380, effective supply 404, surplus +24 candidates).', 'कानपुर नगर रिटेल 1.19× पर उच्चतम है, इसके बाद गोरखपुर रिटेल 1.06× पर है (मांग 380, प्रभावी आपूर्ति 404, अधिशेष +24 उम्मीदवार)।')}
+                  {l('In the synthetic Uttar Pradesh sample, zero trades feature effective supply exceeding 1.2x demand.', 'गोरखपुर और पूरे उत्तर प्रदेश में सभी व्यवसायों के पूर्ण स्कैन से पुष्टि होती है कि ')} <strong>{l('zero trades feature effective supply exceeding 1.2× demand', 'शून्य व्यवसायों में प्रभावी आपूर्ति मांग के 1.2× से अधिक है')}</strong>. {l('Kanpur Nagar Retail is highest at 1.19×, followed by Gorakhpur Retail at 1.06× (demand 380, effective supply 404, surplus +24 candidates).', 'कानपुर नगर रिटेल 1.19× पर उच्चतम है, इसके बाद गोरखपुर रिटेल 1.06× पर है (मांग 380, प्रभावी आपूर्ति 404, अधिशेष +24 उम्मीदवार)।')}
                 </>
               )}
             </p>
             <p className="text-[var(--text-muted)] leading-relaxed text-[11px]">
               {language === 'en' ? (
                 <>
-                  <strong>Policy Fact:</strong> Reallocation alone closes strictly <strong className="text-[var(--text)]">6.2%–13.8%</strong> of Gorakhpur Solar&apos;s 711-person deficit. Closing the remainder requires net-new capital sanctions (+150 greenfield solar lab seats).
+                  <strong>Simulation result</strong> Reallocation alone closes strictly <strong className="text-[var(--text)]">6.2%–13.8%</strong> of Gorakhpur Solar&apos;s 711-person deficit. Adding a 150-seat lab reduces the shortfall further but leaves a gap.
                 </>
               ) : (
                 <>
-                  <strong>{l('Policy Fact:', 'नीतिगत तथ्य:')}</strong> {l('Reallocation alone closes strictly', 'अकेले पुनर्आवंटन से गोरखपुर सोलर की 711 व्यक्तियों की कमी का ठीक')} <strong className="text-[var(--text)]">6.2%–13.8%</strong> {l("of Gorakhpur Solar's 711-person deficit. Closing the remainder requires net-new capital sanctions (+150 greenfield solar lab seats).", 'पूरा होता है। शेष को बंद करने के लिए नए पूंजीगत आवंटन (+150 ग्रीनफील्ड सोलर लैब सीटें) की आवश्यकता होती है।')}
+                  <strong>{l('Simulation result', 'सिमुलेशन परिणाम')}</strong> {l('Reallocation alone closes strictly', 'अकेले पुनर्आवंटन से गोरखपुर सोलर की 711 व्यक्तियों की कमी का ठीक')} <strong className="text-[var(--text)]">6.2%–13.8%</strong> {l("of Gorakhpur Solar's 711-person deficit. Adding a 150-seat lab reduces the shortfall further but leaves a gap.", 'पूरा होता है। 150 सीटों की प्रयोगशाला से कमी और घटती है, पर पूरी तरह समाप्त नहीं होती।')}
                 </>
               )}
             </p>

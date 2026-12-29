@@ -971,7 +971,7 @@ export const IndiaIntelligenceMap: React.FC = () => {
               {/* Bottom Left Provenance Caption */}
               <div className="text-[11px] text-slate-500 dark:text-slate-400 font-mono flex items-center gap-1.5">
                 <Database className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
-                <span>{l('MSDE Labour Intelligence · RUN-2026-10-04-EVAL · Data through Oct 2024', 'MSDE श्रम बुद्धिमत्ता · RUN-2026-10-04-EVAL · अक्टूबर 2024 तक डेटा')}</span>
+                <span>{l('Synthetic pilot data · RUN-2026-10-04-EVAL · Data through Oct 2024', 'MSDE श्रम बुद्धिमत्ता · RUN-2026-10-04-EVAL · अक्टूबर 2024 तक डेटा')}</span>
               </div>
 
               {/* Engine Band Legend Inline */}

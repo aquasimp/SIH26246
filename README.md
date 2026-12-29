@@ -1,48 +1,51 @@
-# KaushalYuva (कौशलयुवा)
+# KaushalYuva · कौशलयुवा
 
-District-level skill-gap forecasting and seat-reallocation prototype built for Smart India Hackathon 2026 (PS 26246, MSDE). It compares projected occupation demand with staged training supply across 16 pilot districts, then models how shifting training seats changes the estimated shortfall under donor-safety guardrails.
+What happens if a district moves 500 training seats from retail to solar installation? In the Gorakhpur example, only **97 seats** can move before the retail shortfall would exceed 5%.
 
-Demo: https://kaushalyuva.vercel.app/ · API spec: [docs/openapi.json](docs/openapi.json) · Evidence ledger: [docs/FINAL_EVIDENCE_RECONCILIATION_LEDGER.md](docs/FINAL_EVIDENCE_RECONCILIATION_LEDGER.md)
+[Open the scenario](https://kaushalyuva.vercel.app/scenarios?preset=rec01) · [Python solver](ml/seat_reallocation_solver.py) · [Browser simulation](frontend/src/lib/scenarioEngine.ts) · [Checks](https://github.com/aquasimp/kaushalyuva/actions/workflows/scenario.yml)
 
-![KaushalYuva district overview](docs/ui-audit/after-identity/overview-1440-en.png)
+**Data source** — Both datasets are synthetic. This Smart India Hackathon prototype (2026, PS 26246) models 16 districts. It has no live ministry feed. The figures illustrate a planning decision and do not describe actual district hiring needs.
 
-## Gorakhpur 97-seat example
+## Try the trade-off
 
-In the scenario studio, Solar PV Installer (`7126.0101`) starts with demand 808, effective supply 97, deficit 711 (gap score 94), while Retail Sales Associate (`5223.0101`) starts with demand 380, 916 seats, and effective supply 404 (score 47). Under the default strict PuLP constraint (donor gap ratio <= 0.05), the solver reallocates **97 seats**, moving the donor to score 52 (Balanced). Reallocation alone closes ~6.2% of the shortfall; pairing it with a 150-seat lab reaches 15.6% (17.2% with 10% mobility) at a planning-assumption capex of ₹18.31 Lakh. See [ml/seat_reallocation_solver.py](ml/seat_reallocation_solver.py) and [tests/test_scenario_studio_policy_logic.py](tests/test_scenario_studio_policy_logic.py).
+Open the preset and change the donor rule. Compare the seats moved with the fraction of the 711-person solar shortfall that the transfer closes. Training seats and trained workers differ because some candidates leave the training pipeline.
+
+| Retail constraint | Seats moved | Solar shortfall closed by the transfer |
+| --- | ---: | ---: |
+| Strict, 5% maximum deficit | 97 | 6.2% |
+| Moderate, 10% maximum deficit | 140 | 8.9% |
+| Permissive, donor score up to 59 | 218 | 13.8% |
+
+The browser computes the scenario locally with TypeScript. The separate FastAPI service runs the PuLP allocation model. [This test](tests/test_demo_scenario_numbers.py) independently checks the baseline against the SQLite records.
 
 ## Run locally
 
-```bash
+From the repository root, start both services with Docker Compose.
+
+```sh
 docker compose up --build
 ```
 
-That starts Next.js on `http://localhost:3000` and FastAPI on `http://localhost:8000/api/overview`. Launcher scripts [run.sh](run.sh) and [run.ps1](run.ps1) are also included.
+Open the [web app](http://localhost:3000/scenarios?preset=rec01) or inspect the [API response](http://localhost:8000/api/overview). Compose points `KAUSHAL_API_URL` at `http://backend:8000`. Outside Compose the [Next.js proxy](frontend/src/lib/apiProxy.ts) defaults to `http://127.0.0.1:8000`. Routes with a fallback can serve bundled examples if the service is unreachable or times out.
 
-For manual runs and checks:
+## Verify the numbers
 
-```bash
-python -m venv .venv
-.venv/bin/pip install -r requirements.txt      # Windows: .venv\Scripts\pip
-.venv/bin/python -m pytest tests               # Windows: .venv\Scripts\python
-```
+Use Python 3.11 in a virtual environment and Node.js 24. From the repository root, run the policy tests, then build the UI and check the public preset.
 
-```bash
+```sh
+python -m pip install -r requirements.txt
+python -m pytest -q tests/test_scenario_studio_policy_logic.py tests/test_gap_engine_boundaries.py tests/test_demo_scenario_numbers.py
 cd frontend
-npm install
+npm ci
+npx playwright install chromium
 npm run build
+npm run test:e2e -- provenance.spec.ts
 ```
 
-## Stack and pipeline
+## Reading the forecasts
 
-- **Frontend:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, `d3-geo`, `topojson-client`, `@playwright/test`.
-- **Backend / ML:** FastAPI, SQLite (`data/kaushal_pulse.db`), pandas, NumPy, LightGBM, scikit-learn, PuLP (CBC solver).
-- **Forecasting code:** [ml/train_demand_model.py](ml/train_demand_model.py) trains the global lagged LightGBM model and saves `ml/model_artifacts/demand_model.pkl` (plus a duplicate copy at `models/demand_lightgbm.pkl`); [ml/predict.py](ml/predict.py) loads `ml/model_artifacts/demand_model.pkl` and blends it with ETS and Theta using inverse-WAPE weights. `ml/lightgbm_forecast.py` is an unused random-noise stub.
-- **Other entry points:** [docs/ARCHITECTURE_SPECIFICATION.md](docs/ARCHITECTURE_SPECIFICATION.md), [tests/test_gap_engine_boundaries.py](tests/test_gap_engine_boundaries.py).
+[Training](ml/train_demand_model.py) fits LightGBM on lagged inputs. [Prediction](ml/predict.py) blends it with ETS and Theta. At six months, the [saved metrics](ml/model_artifacts/metrics.json) put Theta at 5.91% WAPE and LightGBM at 7.11%. The separate out-of-sample report has no checked-in generator. Some endpoints use fallback metrics when artifacts are missing.
 
-## Data and runtime caveats
+For a pilot deployment, restrict the API's permissive CORS defaults and check whether each response came from an artifact or fixture.
 
-- **Synthetic data only:** Both datasets in the repo—including `data/raw/sih_official_dummy_dataset.csv` / `.xlsx` (`data/sih_canonical_dataset.csv`, 16 pilot districts, 2022–2024) and `data/canonical_dataset.csv`—are synthetically generated.
-- **Offline fixture fallback:** [frontend/src/lib/apiProxy.ts](frontend/src/lib/apiProxy.ts) hardcodes `http://127.0.0.1:8000` with a 1200 ms timeout catch fallback. Because container networking and Vercel do not reach `127.0.0.1:8000`, Docker Compose and Vercel deployments serve `demoData.ts` / `scenarioEngine.ts` fixtures unless the proxy URL is configured.
-- **Model benchmark caveats:** In `ml/model_artifacts/metrics.json`, standalone LightGBM (7.11% WAPE at 6M) trails Theta (5.91%), Seasonal Naive (6.26%), and ETS (6.69%); the inverse-WAPE Tri-Model Ensemble Blend drives gains (3.46% WAPE at 12M). Separately, `ml/model_artifacts/out_of_sample_metrics.json` has no checked-in generator script.
-- **Backend defaults:** `backend/main.py` configures CORS with `allow_origins=["*"]` and `allow_credentials=True`, and `/api/model-health` and `ml/predict.py` keep hardcoded fallback metric/RMSE values when artifact files are missing.
-- **No CI:** No GitHub Actions workflow is configured. **License:** [Apache-2.0](LICENSE).
+[API specification](docs/openapi.json) · [Architecture](docs/ARCHITECTURE_SPECIFICATION.md) · [Evidence ledger](docs/FINAL_EVIDENCE_RECONCILIATION_LEDGER.md) · [Apache-2.0](LICENSE)

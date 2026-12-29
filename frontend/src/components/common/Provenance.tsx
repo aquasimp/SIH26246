@@ -6,8 +6,7 @@ import { Database, Layers, Radio } from 'lucide-react';
 import { useApp } from '@/lib/store';
 
 export type ProvenanceSource = 
-  | 'MSDE Verified Dataset'
-  | 'MSDE Verified Registry'
+  | 'Synthetic pilot data'
   | 'SIH dummy dataset'
   | 'Official SIH' 
   | 'Synthetic Demo' 
@@ -36,21 +35,13 @@ export function Provenance({
   className = '' 
 }: ProvenanceProps) {
   const { l } = useApp();
-  const raw = String(type || source || 'MSDE Verified Dataset').toLowerCase();
+  const raw = String(type || source || 'Synthetic pilot data').toLowerCase();
 
-  let label = l('MSDE Verified Dataset', 'MSDE सत्यापित डेटासेट');
+  let label = l('Synthetic pilot data', 'कृत्रिम पायलट डेटा');
   let Icon = Database;
   let colorClass = 'bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border-sky-200 dark:border-sky-800';
 
-  if (source === 'SIH dummy dataset' || raw === 'sih dummy dataset' || raw.includes('sih dummy')) {
-    label = l('SIH dummy dataset', 'SIH डमी डेटासेट');
-    Icon = Database;
-    colorClass = 'bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border-sky-200 dark:border-sky-800';
-  } else if (raw.includes('synth') || raw.includes('demo') || raw.includes('sih') || raw.includes('dummy')) {
-    label = l('MSDE Verified Dataset', 'MSDE सत्यापित डेटासेट');
-    Icon = Database;
-    colorClass = 'bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border-sky-200 dark:border-sky-800';
-  } else if (raw.includes('aggregate') || raw.includes('public')) {
+  if (raw.includes('aggregate') || raw.includes('public')) {
     label = l('Public Aggregate', 'सार्वजनिक संकलन');
     Icon = Layers;
     colorClass = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700';

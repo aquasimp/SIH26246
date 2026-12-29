@@ -1,17 +1,11 @@
-/**
- * KaushalYuva API Proxy Helper
- * Ministry of Skill Development & Entrepreneurship (MSDE) — PS 26246
- * 
- * Provides single-source-of-truth proxying to the Python FastAPI analytical backend
- * (port 8000) with automatic zero-downtime graceful fallback to deterministic local datasets.
- */
-
+/** Server-side API proxy. Callers use synthetic fixtures if FastAPI is unavailable. */
 export async function proxyToBackend(endpointAndQuery: string, options?: RequestInit) {
+  const baseUrl = process.env.KAUSHAL_API_URL || 'http://127.0.0.1:8000';
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 1200);
   try {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 1200);
 
-    const backendUrl = `http://127.0.0.1:8000${endpointAndQuery}`;
+    const backendUrl = `${baseUrl.replace(/\/$/, '')}${endpointAndQuery}`;
     const response = await fetch(backendUrl, {
       ...options,
       signal: controller.signal,
@@ -20,8 +14,6 @@ export async function proxyToBackend(endpointAndQuery: string, options?: Request
         ...(options?.headers || {})
       }
     });
-
-    clearTimeout(timeout);
 
     if (response.ok) {
       const contentType = response.headers.get('content-type') || '';
@@ -34,6 +26,8 @@ export async function proxyToBackend(endpointAndQuery: string, options?: Request
     }
   } catch (err) {
     // Backend offline or timeout -> use local deterministic fallback
+  } finally {
+    clearTimeout(timeout);
   }
 
   return { success: false, isText: false, data: null };

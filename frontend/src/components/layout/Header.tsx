@@ -90,7 +90,7 @@ export const Header: React.FC = () => {
               <span>{l('Home', 'होम')}</span>
             </Link>
             <span className="font-semibold text-slate-700 dark:text-slate-300 shrink-0">
-              {l('MSDE', 'एमएसडीई')}
+              {l('Pilot demo', 'पायलट डेमो')}
             </span>
             <span className="text-slate-300 dark:text-slate-600 shrink-0">/</span>
             <span className="text-slate-700 dark:text-slate-300 font-medium shrink-0 max-w-[110px] truncate" title={localizedState}>
@@ -116,7 +116,7 @@ export const Header: React.FC = () => {
             title={l('Snapshot: RUN-2026-10-04-EVAL • Tri-Model Ensemble Blend', 'स्नैपशॉट: RUN-2026-10-04-EVAL • त्रि-मॉडल मिश्रण')}
           >
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
-            <span>{l('Dataset: MSDE Oct 2024', 'डेटासेट: MSDE अक्टू. 2024')}</span>
+            <span>{l('Dataset: Synthetic · Oct 2024', 'डेटासेट: कृत्रिम · अक्टू. 2024')}</span>
             <ChevronDown className="w-3 h-3 text-slate-400" />
           </button>
 

@@ -34,7 +34,7 @@ export default function ForecastPage() {
             <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-sky-500/15 text-sky-700 dark:text-sky-300 border border-sky-500/30">
               {l('Econometric Predictive Engine', 'अर्थमितीय पूर्वानुमान इंजन')}
             </span>
-            <Provenance source="MSDE Verified Registry" />
+            <Provenance source="Synthetic pilot data" />
           </div>
           <h1 className="page-title-editorial">
             {language !== 'en' ? (
@@ -46,7 +46,7 @@ export default function ForecastPage() {
             )}
           </h1>
           <p className="text-sm text-[var(--text-muted)] mt-1 max-w-2xl leading-relaxed">
-            {l('Multi-horizon machine learning forecasting of trade demand versus staged employable labour supply. Sourced dynamically from verified out-of-sample backtests.', 'व्यवसाय मांग बनाम चरणबद्ध रोजगार योग्य श्रम आपूर्ति का बहु-क्षितिज मशीन लर्निंग पूर्वानुमान। सत्यापित आउट-ऑफ-सैंपल बैकटेस्ट से गतिशील रूप से प्राप्त।')}
+            {l('Multi-horizon machine learning forecasting of trade demand versus staged employable labour supply. These projections use synthetic pilot data.', 'व्यवसाय मांग बनाम चरणबद्ध रोजगार योग्य श्रम आपूर्ति का बहु-क्षितिज मशीन लर्निंग पूर्वानुमान। ये अनुमान कृत्रिम डेटा पर आधारित हैं।')}
           </p>
         </div>
 

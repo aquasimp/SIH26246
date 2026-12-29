@@ -27,10 +27,10 @@ export function DataSourceControl() {
               ? 'bg-[var(--surface-solid)] text-[var(--text)] shadow-xs'
               : 'text-[var(--text-muted)] hover:text-[var(--text)]'
           }`}
-          title={l('MSDE Verified Dataset (Competition Baseline Snapshot)', 'MSDE सत्यापित डेटासेट (प्रतियोगिता बेसलाइन)')}
+          title={l('Synthetic pilot data (Competition Baseline Snapshot)', 'कृत्रिम पायलट डेटा (प्रतियोगिता बेसलाइन)')}
         >
           <Database className="w-3 h-3 text-[var(--brand-secondary)] shrink-0" />
-          <span>{l('MSDE Data', 'MSDE डेटा')}</span>
+          <span>{l('Pilot demo', 'पायलट डेमो')}</span>
         </button>
 
         <button
@@ -41,7 +41,7 @@ export function DataSourceControl() {
               ? 'bg-[var(--surface-solid)] text-[var(--oversupply)] shadow-xs'
               : 'text-[var(--text-muted)] hover:text-[var(--text)]'
           }`}
-          title={l('Extended Multi-district Benchmark', 'विस्तारित बहु-जिला बेंचमार्क')}
+          title={l('Extended synthetic benchmark', 'विस्तारित बहु-जिला बेंचमार्क')}
         >
           <FlaskConical className="w-3 h-3 text-[var(--oversupply)] shrink-0" />
           <span>{l('Extended Data', 'विस्तारित डेटा')}</span>
@@ -66,10 +66,10 @@ export function DataSourceControl() {
             <span>{l('Dual Dataset Intelligence Modes', 'दोहरी डेटासेट प्रणाली')}</span>
           </div>
           <p className="text-[var(--text-muted)] mb-1.5">
-            <strong className="text-[var(--text)]">{l('MSDE Verified Dataset:', 'MSDE सत्यापित डेटासेट:')}</strong> {l('Official evaluation baseline snapshot (Gorakhpur Solar/Retail).', 'आधिकारिक मूल्यांकन बेसलाइन स्नैपशॉट (गोरखपुर सोलर/रिटेल)।')}
+            <strong className="text-[var(--text)]">{l('Synthetic pilot data:', 'कृत्रिम पायलट डेटा:')}</strong> {l('Simulated baseline (Gorakhpur Solar/Retail).', 'सिमुलेशन का आधार (गोरखपुर सोलर/रिटेल)।')}
           </p>
           <p className="text-[var(--text-muted)]">
-            <strong className="text-[var(--text)]">{l('Extended Dataset:', 'विस्तारित डेटासेट:')}</strong> {l('Multi-district evaluation benchmark for national simulations.', 'सिमुलेशन और संवेदनशीलता परीक्षण के लिए बहु-जिला मूल्यांकन बेंचमार्क।')}
+            <strong className="text-[var(--text)]">{l('Extended Dataset:', 'विस्तारित डेटासेट:')}</strong> {l('Synthetic district records for sensitivity tests.', 'संवेदनशीलता परीक्षण के लिए कई जिलों के कृत्रिम रिकॉर्ड।')}
           </p>
         </div>
       )}

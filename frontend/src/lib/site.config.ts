@@ -7,7 +7,7 @@ export const siteConfig = {
   name: 'KaushalYuva',
   nameHi: 'कौशलयुवा',
   mark: 'KY',
-  title: 'KaushalYuva — Labour Market Intelligence | MSDE',
+  title: 'KaushalYuva | Skill planning demo',
   tagline: "Skills for India's youth, planned before the shortage.",
   taglineHi: 'देश के युवाओं के कौशल की योजना, कमी आने से पहले।',
   description: 'AI-Enabled Labour Market Intelligence and Skill Demand-Supply Forecasting Engine for Ministry of Skill Development & Entrepreneurship.',
@@ -16,14 +16,14 @@ export const siteConfig = {
     name: 'Smart India Hackathon 2026',
     problemStatement: 'PS 26246',
     ministry: 'Ministry of Skill Development & Entrepreneurship (MSDE)',
-    datasetVersion: 'Official SIH Dataset v2.1',
+    datasetVersion: 'Synthetic pilot data v2.1',
     runId: 'RUN-SIH-001',
     modelVersion: 'Ensemble Model v2.1.0'
   },
 
   urls: {
     live: 'https://kaushalyuva.vercel.app',
-    github: 'https://github.com/aquasimp/SIH26246',
+    github: 'https://github.com/aquasimp/kaushalyuva',
     msde: 'https://www.msde.gov.in',
     sih: 'https://www.sih.gov.in'
   },

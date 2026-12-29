@@ -373,7 +373,7 @@ def update_slide_6(slide):
             "• Live Working Platform Links:\n"
             "  - Primary Web Platform: https://kaushalyuva.vercel.app [LIVE]\n"
             "  - Video Demo: https://youtu.be/zBtUsWTAiAc [VIDEO]\n"
-            "  - Source Code: https://github.com/aquasimp/SIH26246 [REPO]"
+            "  - Source Code: https://github.com/aquasimp/kaushalyuva [REPO]"
         )
         set_text(shapes_map["TextBox 29"], c3, font_size=Pt(9.2), bold=False)
 

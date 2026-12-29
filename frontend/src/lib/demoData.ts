@@ -24,7 +24,7 @@ export const EXPORT_METADATA = {
   statesCount: 5,
   tradesCount: 16,
   datasetMode: 'msde_eval' as const,
-  dataSource: 'MSDE Labour Intelligence Registry',
+  dataSource: 'Synthetic pilot dataset',
   statusLabel: 'Precomputed from evaluation pipeline RUN-2026-10-04',
   statusLabelHi: 'मूल्यांकन पाइपलाइन RUN-2026-10-04 से पूर्व-गणना'
 };
@@ -2290,7 +2290,7 @@ export const EARLY_WARNING_ALERTS: EarlyWarningAlert[] = [
     triggerHi: 'पिछले तीनों तिमाहियों में लगातार गंभीर कमी (गैप स्कोर 94/100)। 97 रोजगार योग्य उम्मीदवारों के मुकाबले 808 रिक्तियां (घाटा: 711)।',
     forecastHorizon: '6M',
     confidence: 91,
-    datasetChip: 'MSDE Labour Registry',
+    datasetChip: 'Synthetic pilot data',
     derivation: 'Gap Engine Deficit Matrix',
     metrics: {
       demandGrowth: '+38.4%',
@@ -2319,7 +2319,7 @@ export const EARLY_WARNING_ALERTS: EarlyWarningAlert[] = [
     triggerHi: '6M मांग में +17.0% की वृद्धि होकर केवल 6 रोजगार योग्य उम्मीदवारों के मुकाबले 193 रिक्तियां (घाटा: 187 उम्मीदवार; उपलब्ध आपूर्ति 8, तत्परता दर 0.70)।',
     forecastHorizon: '6M',
     confidence: 84,
-    datasetChip: 'MSDE Labour Registry',
+    datasetChip: 'Synthetic pilot data',
     derivation: 'Alert Engine Threshold Detector',
     metrics: {
       demandGrowth: '+17.0%',
@@ -2349,7 +2349,7 @@ export const EARLY_WARNING_ALERTS: EarlyWarningAlert[] = [
     triggerHi: 'भौतिक प्रशिक्षण क्षमता (916 सीटें) अवशोषण क्षमता से 141% अधिक है (मांग से 536 बर्बाद सीटें)। क्षमता अधिशेष (सीटें)।',
     forecastHorizon: '6M',
     confidence: 88,
-    datasetChip: 'MSDE Labour Registry',
+    datasetChip: 'Synthetic pilot data',
     derivation: 'Capacity Surplus Analysis',
     metrics: {
       demandGrowth: '-4.2%',
@@ -2378,7 +2378,7 @@ export const EARLY_WARNING_ALERTS: EarlyWarningAlert[] = [
     triggerHi: 'स्वचालित कपड़ा कटाई और कम्प्यूटरीकृत सिलाई से विनिर्माण समूहों में प्रवेश स्तर के मानव श्रम की आवश्यकता कम हो रही है।',
     forecastHorizon: '6M',
     confidence: 82,
-    datasetChip: 'MSDE Labour Registry',
+    datasetChip: 'Synthetic pilot data',
     derivation: 'Industry Signal Acceleration',
     metrics: {
       demandGrowth: '-8.5%',
@@ -2408,7 +2408,7 @@ export const EARLY_WARNING_ALERTS: EarlyWarningAlert[] = [
     triggerHi: 'भौतिक प्रशिक्षण क्षमता (754 सीटें) स्थानीय भर्ती मांग से 410 सीटें अधिक है (344 मांग से 119% अधिक)। 344 मांग के मुकाबले प्रभावी उम्मीदवार आपूर्ति 391 है (अंतर स्कोर 44, संतुलित)।',
     forecastHorizon: '6M',
     confidence: 84,
-    datasetChip: 'MSDE Labour Registry',
+    datasetChip: 'Synthetic pilot data',
     derivation: 'Capacity Surplus Analysis',
     metrics: {
       demandGrowth: '-6.1%',
@@ -2463,7 +2463,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     },
     confidence: 82,
     status: 'pending',
-    datasetChip: 'MSDE LP Optimization',
+    datasetChip: 'Simulated allocation',
     derivation: 'Linear Programming Solver (PuLP)',
     options: [
       {
@@ -2527,7 +2527,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     },
     confidence: 81,
     status: 'pending',
-    datasetChip: 'MSDE Policy Forecast',
+    datasetChip: 'Synthetic forecast',
     derivation: 'Deficit: 741 | Funnel conversion: 400 seats → 240 employable | CapEx: ₹26.0L'
   },
   // 3. Coimbatore Precision CNC Hub
@@ -2571,7 +2571,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     },
     confidence: 86,
     status: 'pending',
-    datasetChip: 'MSDE Policy Brief',
+    datasetChip: 'Demo policy brief',
     derivation: 'Deficit: 729 | Funnel conversion: 350 seats → 168 employable (48%) | CapEx: ₹22.75L'
   },
   // 4. Ahmedabad CNC Hub
@@ -2607,7 +2607,7 @@ export const RECOMMENDATIONS: Recommendation[] = [
     },
     confidence: 79,
     status: 'pending',
-    datasetChip: 'MSDE Strategic Review',
+    datasetChip: 'Demo review',
     derivation: 'Industry Cluster Demand Analysis'
   }
 ];
@@ -2629,7 +2629,7 @@ export const DATA_HEALTH_METRIC: DataHealthMetric = {
   lastIngestDate: '2026-10-04',
   pipelineRunId: 'RUN-SIH-001',
   datasetMode: 'msde_canonical',
-  dataSource: 'MSDE Labour Intelligence Registry',
+  dataSource: 'Synthetic pilot dataset',
   wapeBaseline: 6.70,
   wapeLightgbm: 2.86,
   errorReductionPercent: 57.31,
@@ -2646,7 +2646,7 @@ export const DATA_HEALTH_METRIC: DataHealthMetric = {
     { horizon: '12M', model: 'LightGBM Regressor', wape: 4.15, mase: 0.69, coverage_80: 79.4, coverage_95: 93.8, sample_count: 512 }
   ],
   sources: [
-    { name: 'MSDE Canonical Monthly Labour Intelligence Dataset', type: 'Government Registry', status: 'Active', records: '8,704', latency: '42ms' },
+    { name: 'Synthetic monthly labour dataset', type: 'Demo Dataset', status: 'Active', records: '8,704', latency: '42ms' },
     { name: 'Local Government Directory (LGD) Master', type: 'Public Aggregate', status: 'Synced', records: '16 Districts', latency: '12ms' },
     { name: 'National Classification of Occupations (NCO-2015)', type: 'Public Aggregate', status: 'Synced', records: '16 Trades', latency: '8ms' },
     { name: 'National Career Service (NCS) API Feed', type: 'Planned Government Feed', status: 'Pending', records: 'Scheduled', latency: 'N/A' }
@@ -2663,8 +2663,8 @@ export const COPILOT_KNOWLEDGE = [
   {
     question: 'What dataset is currently loaded?',
     questionHi: 'वर्तमान में कौन सा डेटासेट लोड है?',
-    answer: 'The system is currently running on the MSDE Labour Intelligence Registry (run RUN-SIH-001, data through Oct 2024) covering 16 districts across 5 states (Uttar Pradesh, Maharashtra, Karnataka, Gujarat, Tamil Nadu) and 16 occupational trades.',
-    answerHi: 'प्रणाली वर्तमान में MSDE श्रम आसूचना रजिस्ट्री (रन RUN-SIH-001, डेटा अक्टूबर 2024 तक) पर चल रही है, जिसमें 5 राज्यों (उत्तर प्रदेश, महाराष्ट्र, कर्नाटक, गुजरात, तमिलनाडु) के 16 जिले और 16 व्यावसायिक ट्रेड्स शामिल हैं।'
+    answer: 'The system is currently running on the Synthetic pilot dataset (run RUN-SIH-001, data through Oct 2024) covering 16 districts across 5 states (Uttar Pradesh, Maharashtra, Karnataka, Gujarat, Tamil Nadu) and 16 occupational trades.',
+    answerHi: 'प्रणाली वर्तमान में कृत्रिम पायलट डेटा (रन RUN-SIH-001, डेटा अक्टूबर 2024 तक) पर चल रही है, जिसमें 5 राज्यों (उत्तर प्रदेश, महाराष्ट्र, कर्नाटक, गुजरात, तमिलनाडु) के 16 जिले और 16 व्यावसायिक ट्रेड्स शामिल हैं।'
   },
   {
     question: 'How is the Gorakhpur solar shortfall solved?',

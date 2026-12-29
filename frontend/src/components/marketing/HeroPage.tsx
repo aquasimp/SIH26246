@@ -50,7 +50,7 @@ export function HeroPage() {
           <div className="hero-pill-badge">
             <span className="eyebrow-bullet" />
             <span className="badge-text">
-              {l('MSDE / SIDH · NATIONAL LABOUR INTELLIGENCE & FORECASTING ENGINE', 'MSDE / SIDH · राष्ट्रीय श्रम बाजार बुद्धिमत्ता एवं पूर्वानुमान इंजन')}
+              {l('SIH 2026 · SKILL FORECASTING WITH SYNTHETIC DATA', 'SIH 2026 · कृत्रिम डेटा पर कौशल पूर्वानुमान')}
             </span>
           </div>
 
@@ -326,7 +326,7 @@ export function HeroPage() {
                     {l('Transfer 97 Seats: Retail Sales → Solar PV', '97 सीटों का स्थानांतरण: रिटेल सेल्स → सोलर पीवी')}
                   </h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    {l('Gorakhpur ITI Complex · Retrofit Feasibility Verified', 'गोरखपुर आईटीआई परिसर · रेट्रोफ़िट व्यवहार्यता सत्यापित')}
+                    {l('Gorakhpur ITI Complex · Simulated retrofit', 'गोरखपुर आईटीआई परिसर · रेट्रोफ़िट का सिमुलेशन')}
                   </p>
                 </div>
 

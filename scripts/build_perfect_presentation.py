@@ -607,7 +607,7 @@ def build_slide_6(slide):
         ([("COIN-OR PuLP Simplex LP Solver – ", 10.5, True, NAVY), ("Exact linear programming implementation for constrained seat reallocations.  ", 9.5, False, SLATE_DARK), ("Link", 10, True, CYAN)], 0, 13),
         ([("National Classification of Occupations (NCO-2015, MoLE) – ", 10.5, True, NAVY), ("8-digit standardized occupational taxonomic hierarchy.  ", 9.5, False, SLATE_DARK), ("Link", 10, True, CYAN)], 0, 15),
         ([("Live Platform: ", 10.5, True, CYAN), ("https://kaushalyuva.vercel.app  [Primary Production Engine]", 9.5, False, SLATE_DARK)], 0, 8),
-        ([("Codebase Repository: ", 10.5, True, CYAN), ("https://github.com/aquasimp/SIH26246  [Complete Source Code]", 9.5, False, SLATE_DARK)], 0, 2)
+        ([("Codebase Repository: ", 10.5, True, CYAN), ("https://github.com/aquasimp/kaushalyuva  [Complete Source Code]", 9.5, False, SLATE_DARK)], 0, 2)
     ]
     clear_and_set_runs(ref_box, ref_data)
 

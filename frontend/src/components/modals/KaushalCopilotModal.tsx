@@ -43,7 +43,7 @@ export const KaushalCopilotModal: React.FC = () => {
       id: 'init-1',
       sender: 'assistant',
       text: l(
-        'Welcome! I am Kaushal Copilot — MSDE Labour Market Intelligence Assistant. Ask me about district shortages, 6-month forecasts, explainability drivers, or policy seat reallocation impacts.',
+        'Welcome! I am Kaushal Copilot — skill planning demo assistant. Ask me about district shortages, 6-month forecasts, explainability drivers, or policy seat reallocation impacts.',
         'नमस्ते! मैं कौशल कोपायलट हूँ — एमएसडीई श्रम बाजार बुद्धिमत्ता सहायक। आप मुझसे किसी भी जिले में कौशल अंतराल, मांग पूर्वानुमान, या सीट पुनर्वितरण के बारे में पूछ सकते हैं।'
       ),
       timestamp: 'Just now',
@@ -96,7 +96,7 @@ export const KaushalCopilotModal: React.FC = () => {
     } else if (lower.includes('policy brief') || lower.includes('generate') || lower.includes('pdf')) {
       customAnswer = {
         text: l(
-          'MSDE Policy Brief Dossier Ready: 4 high-confidence interventions queued. 1) Gorakhpur: 97-seat Solar PV transfer (₹6.31L CapEx, ₹6.3L savings). 2) Pune: 400-seat EV Powertrain Diagnostics Hub (₹26.0L CapEx). 3) Coimbatore: 350-seat Precision CNC Cluster (₹22.75L CapEx). 4) Ahmedabad: 250-seat Multi-Axis CNC expansion. Use the "Export Data & Reports" button to download.',
+          'Demo policy brief Dossier Ready: 4 high-confidence interventions queued. 1) Gorakhpur: 97-seat Solar PV transfer (₹6.31L CapEx, ₹6.3L savings). 2) Pune: 400-seat EV Powertrain Diagnostics Hub (₹26.0L CapEx). 3) Coimbatore: 350-seat Precision CNC Cluster (₹22.75L CapEx). 4) Ahmedabad: 250-seat Multi-Axis CNC expansion. Use the "Export Data & Reports" button to download.',
           'एमएसडीई नीति संक्षिप्त विवरण तैयार: 4 उच्च-विश्वसनीयता हस्तक्षेप पंक्तिबद्ध हैं। गोरखपुर (97 सीटें), पुणे (400 सीटें), कोयंबटूर (350 सीटें), और अहमदाबाद (250 सीटें)। डाउनलोड करने के लिए "Export Data & Reports" का उपयोग करें।'
         ),
         source: 'MSDE Automated Policy Formulation Engine',
@@ -139,7 +139,7 @@ export const KaushalCopilotModal: React.FC = () => {
           sender: 'assistant',
           text: l(match.answer, match.answerHi || match.answer),
           timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-          source: 'MSDE Labour Intelligence Multi-Source Aggregate',
+          source: 'Synthetic district examples',
           runId: 'RUN-SIH-001',
           confidence: 94
         };
@@ -167,7 +167,7 @@ export const KaushalCopilotModal: React.FC = () => {
   const presetQuestions = [
     'Simulate 97-seat transfer in Gorakhpur',
     'Compare Solar PV deficit across UP districts',
-    'Generate MSDE Policy Brief PDF',
+    'Generate Demo policy brief PDF',
     'Why is Solar PV in Gorakhpur short by 711?',
     'What dataset and ML pipeline is loaded?'
   ];

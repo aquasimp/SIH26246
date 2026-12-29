@@ -55,7 +55,7 @@ export default function DataHealthPage() {
   };
 
   const getLocalizedSourceName = (name: string) => {
-    if (name.includes('Canonical Monthly Labour Intelligence Dataset') || name.includes('MSDE Canonical') || name.includes('SIH Monthly Intelligence')) return l(name, 'MSDE विहित मासिक श्रम आसूचना डेटासेट');
+    if (name.includes('Canonical Monthly Labour Intelligence Dataset') || name.includes('Synthetic monthly labour dataset') || name.includes('SIH Monthly Intelligence')) return l(name, 'कृत्रिम मासिक श्रम डेटासेट');
     if (name.includes('Local Government Directory')) return l(name, 'स्थानीय सरकारी निर्देशिका (LGD) मास्टर');
     if (name.includes('National Classification of Occupations')) return l(name, 'राष्ट्रीय व्यवसाय वर्गीकरण (NCO-2015)');
     if (name.includes('National Career Service')) return l(name, 'राष्ट्रीय करियर सेवा (NCS) API फ़ीड');
@@ -386,15 +386,15 @@ export default function DataHealthPage() {
           </strong>
           {language === 'en' ? (
             <>
-              Evaluated across 6 walk-forward temporal origins (<span className="font-mono">2023-05-01</span> through <span className="font-mono">2023-10-01</span>) on the MSDE canonical evaluation dataset across 1,536 series-horizon observations. Models trained strictly with $t-1$ lagged inputs (zero leakage). 
+              Evaluated across 6 walk-forward temporal origins (<span className="font-mono">2023-05-01</span> through <span className="font-mono">2023-10-01</span>) on the synthetic evaluation dataset across 1,536 series-horizon observations. Models trained strictly with $t-1$ lagged inputs (zero leakage).
               <span className="block mt-1 font-semibold text-[var(--text)]">
                 Limitation: LightGBM alone is not the best single model across horizons.
               </span>
-              Theta outperforms LightGBM at 3M (4.93% vs 5.67% WAPE) and 6M (5.91% vs 7.11% WAPE), while ETS outperforms at 12M (3.92% vs 5.29% WAPE). Production forecasts therefore deploy an out-of-fold inverse-WAPE weighted <strong>Tri-Model Ensemble Blend (LightGBM + Theta + ETS)</strong> without look-ahead bias, achieving the lowest overall error (3.46% WAPE at 12M) while maintaining well-calibrated 80% (~79.2%) and 95% (~95.8%) interval coverage.
+              Theta outperforms LightGBM at 3M (4.93% vs 5.67% WAPE) and 6M (5.91% vs 7.11% WAPE), while ETS outperforms at 12M (3.92% vs 5.29% WAPE). The forecasting model uses an out-of-fold inverse-WAPE weighted <strong>Tri-Model Ensemble Blend (LightGBM + Theta + ETS)</strong> without look-ahead bias, achieving the lowest overall error (3.46% WAPE at 12M) while maintaining well-calibrated 80% (~79.2%) and 95% (~95.8%) interval coverage.
             </>
           ) : (
             <>
-              {l('Evaluated across 6 walk-forward temporal origins on the MSDE canonical evaluation dataset across 1,536 series-horizon observations.', 'आधिकारिक MSDE मासिक डेटासेट पर 1,536 श्रृंखला-क्षितिज अवलोकनों पर 6 वॉक-फॉरवर्ड लौकिक उद्गमों (')}
+              {l('Evaluated across 6 walk-forward temporal origins on the synthetic evaluation dataset across 1,536 series-horizon observations.', 'कृत्रिम मासिक डेटासेट पर 1,536 श्रृंखला-क्षितिज अवलोकनों पर 6 वॉक-फॉरवर्ड लौकिक उद्गमों (')}
               <span className="font-mono">2023-05-01</span> {l('through', 'से')} <span className="font-mono">2023-10-01</span>
               {l('). Models trained strictly with t-1 lagged inputs (zero leakage).', ') में मूल्यांकित। मॉडल सख्ती से t-1 विलंबित इनपुट (शून्य रिसाव) के साथ प्रशिक्षित।')} 
               <span className="block mt-1 font-semibold text-[var(--text)]">

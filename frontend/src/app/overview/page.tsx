@@ -284,7 +284,7 @@ export default function OverviewPage() {
             </p>
           </div>
           <span className="text-[11px] text-slate-500 font-medium px-2.5 py-0.5 rounded-full bg-white/60 dark:bg-slate-800/60 border border-slate-200/80 dark:border-white/10 shrink-0 hidden sm:block font-mono">
-            {l('MSDE Verified Registry · Oct 2024', 'MSDE सत्यापित रजिस्ट्री · अक्टू. 2024')}
+            {l('Synthetic pilot data · Oct 2024', 'कृत्रिम पायलट डेटा · अक्टू. 2024')}
           </span>
         </div>
         <IndiaIntelligenceMap />

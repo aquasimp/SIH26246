@@ -31,8 +31,8 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://kaushalyuva.vercel.app'),
-  title: "KaushalYuva — AI-Enabled Labour Market Intelligence & Skill Demand-Supply Forecasting Engine | MSDE",
-  description: "Executive national intelligence platform predicting skill shortages, training oversupply, and policy interventions for Ministry of Skill Development and Entrepreneurship (MSDE).",
+  title: "KaushalYuva | Skill planning demo",
+  description: "Explore district skill forecasts and seat allocation with synthetic training data for SIH 2026.",
   other: {
     google: 'notranslate',
   },
