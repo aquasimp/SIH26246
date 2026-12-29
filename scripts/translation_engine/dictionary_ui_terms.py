@@ -2,7 +2,7 @@
 # en, hi, mr, ta, te, kn, bn
 
 UI_TERMS = {
-    # Proof strip & Hero key items (From User Screenshots)
+    # Proof strip and hero key items
     "COVERAGE:": {
         "en": "COVERAGE:", "hi": "कवरेज:", "mr": "व्याप्ती:",
         "ta": "வரம்பு:", "te": "పరిధి:", "kn": "ವ್ಯಾಪ್ತಿ:", "bn": "কভারেজ:"

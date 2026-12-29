@@ -133,7 +133,7 @@ export default function ApiExportsPage() {
         </p>
       </div>
 
-      {/* API Navigator & Interactive Console (Section 32) */}
+      {/* API Navigator & Interactive Console */}
       <GlassPanel
         className="liquid-glass-card hud-corner-card"
         title={l('Interactive Labour Intelligence API Explorer', 'इंटरएक्टिव श्रम खुफिया एपीआई एक्सप्लोरर')}

@@ -176,7 +176,7 @@ export const Header: React.FC = () => {
             )}
           </button>
 
-          {/* Ask Assistant Button — Luminous Liquid Glass Pill (NO harsh black!) */}
+          {/* Ask Assistant button */}
           <button
             type="button"
             onClick={() => setCopilotOpen(true)}

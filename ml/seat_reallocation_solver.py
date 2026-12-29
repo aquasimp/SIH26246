@@ -35,7 +35,7 @@ def optimize_seat_reallocation(
     """
     prob = pulp.LpProblem("KaushalPulse_Seat_Reallocation", pulp.LpMaximize)
 
-    # 1. Precompute Donor Safety Limits (LP Hardening Requirement)
+    # Precompute donor safety limits
     donor_limits = {}
     for d in donor_trades:
         d_demand = float(d.get("demand", 380))

@@ -95,7 +95,7 @@ export default function SkillGapsPage() {
 
       <FilterBar />
 
-      {/* Hero 3-Pillar Macro Summary (Section 20) */}
+      {/* Hero 3-Pillar Macro Summary */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         {/* Shortage Pillar */}
         <div 
@@ -195,7 +195,7 @@ export default function SkillGapsPage() {
         />
       )}
 
-      {/* Hero Visual: Gap Score Diagnostics (Section 21) */}
+      {/* Hero Visual: Gap Score Diagnostics */}
       <GlassPanel
         title={l(`Selected Trade Gap Diagnostics: ${activeOcc.title}`, `चयनित व्यवसाय अंतर निदान: ${activeOcc.titleHi || activeOcc.title}`)}
         subtitle={l(`Normalized Gap Score & sub-index breakdown for NCO ${activeOcc.ncoCode}.`, `NCO ${activeOcc.ncoCode} के लिए सामान्यीकृत अंतर स्कोर और उप-सूचकांक विश्लेषण।`)}
@@ -455,7 +455,7 @@ export default function SkillGapsPage() {
         );
       })()}
 
-      {/* Gap Severity Registry Table (Section 20) */}
+      {/* Gap Severity Registry Table */}
       <GlassPanel
         title={l('National Gap Severity Registry', 'राष्ट्रीय अंतर गंभीरता रजिस्ट्री')}
         subtitle={l('Granular breakdown of net labour gaps, forecast shortage probabilities, confidence scores, and persistence flags.', 'शुद्ध श्रम अंतर, पूर्वानुमानित कमी प्रायिकता, विश्वसनीयता स्कोर और स्थिरता संकेतों का विस्तृत विवरण।')}

@@ -154,7 +154,7 @@ export function HeroPage() {
         </div>
       </section>
 
-      {/* 2. Compact Proof Strip with Liquid Glass */}
+      {/* 2. Compact Proof Strip */}
       <section className="w-full max-w-[1536px] px-4 sm:px-8 lg:px-10 py-5">
         <div className="liquid-glass-card py-3.5 px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-slate-200/80 dark:divide-slate-800 gap-y-3 sm:gap-y-2 lg:gap-y-0 shadow-xs">
           {/* Geography */}

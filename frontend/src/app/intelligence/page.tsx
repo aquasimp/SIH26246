@@ -76,7 +76,7 @@ export default function LabourIntelligencePage() {
 
       <FilterBar />
 
-      {/* Top 4 Intelligence Indicator Cards (Section 17) */}
+      {/* Top 4 Intelligence Indicator Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {/* Card 1: Demand Pressure Index */}
         <div className="p-5 rounded-2xl glass border border-[var(--border)] flex flex-col justify-between">
@@ -215,7 +215,7 @@ export default function LabourIntelligencePage() {
         </div>
       </div>
 
-      {/* Interactive Occupation Table (Section 17) */}
+      {/* Interactive Occupation Table */}
       <GlassPanel
         title={l('Comprehensive Occupational Demand Table', 'व्यापक व्यावसायिक मांग तालिका')}
         subtitle={l('Ranked list of standardized occupations showing current vacancies, projected growth rates, and pressure indices.', 'मानकीकृत व्यवसायों की श्रेणीबद्ध सूची जो वर्तमान रिक्तियां, अनुमानित वृद्धि दर और दबाव सूचकांक दर्शाती है।')}

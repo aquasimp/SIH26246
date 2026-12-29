@@ -78,7 +78,7 @@ export default function DistrictDetailPage({ params }: { params: Promise<{ id: s
         </button>
       </div>
 
-      {/* Hero District Header (Section 24) */}
+      {/* Hero District Header */}
       <div className="p-6 sm:p-7 rounded-2xl liquid-glass-card hud-corner-card flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div>
           <div className="flex flex-wrap items-center gap-2 mb-2">
@@ -111,7 +111,7 @@ export default function DistrictDetailPage({ params }: { params: Promise<{ id: s
         </div>
       </div>
 
-      {/* 5 Hero Diagnostic Cards (Section 23) */}
+      {/* 5 Hero Diagnostic Cards */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
         {/* Card 1: Demand Index */}
         <div className="p-4 rounded-xl liquid-glass-card">
@@ -179,7 +179,7 @@ export default function DistrictDetailPage({ params }: { params: Promise<{ id: s
         </div>
       </div>
 
-      {/* Top Shortage vs Oversupplied Trades (Section 23) */}
+      {/* Top Shortage vs Oversupplied Trades */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {/* Top Shortage Trades */}
         <GlassPanel
@@ -251,7 +251,7 @@ export default function DistrictDetailPage({ params }: { params: Promise<{ id: s
         </GlassPanel>
       </div>
 
-      {/* Recommended Government Interventions for this District (Section 24) */}
+      {/* Recommended Government Interventions for this District */}
       <GlassPanel
         title={l(`Recommended Government Interventions for ${localizedDistrictName}`, `${localizedDistrictName} के लिए अनुशंसित सरकारी हस्तक्षेप`)}
         subtitle={l('Ranked policy actions ready for ministerial consideration.', 'मंत्रिस्तरीय विचार के लिए तैयार क्रमबद्ध नीतिगत कार्य।')}

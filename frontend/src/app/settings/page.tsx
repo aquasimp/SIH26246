@@ -45,7 +45,7 @@ export default function SettingsPage() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {/* Card 1: Demo Mode (Section 50) */}
+        {/* Card 1: Demo Mode */}
         <div className="p-6 rounded-2xl liquid-glass-card hud-corner-card flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between mb-3 pb-3 border-b border-slate-200/80 dark:border-white/10">

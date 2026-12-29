@@ -161,7 +161,7 @@ export default function DataHealthPage() {
         />
       )}
 
-      {/* 6 Top Governance KPI Cards (Section 31) */}
+      {/* 6 Top Governance KPI Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 gap-3.5 sm:gap-4">
         {/* Metric 1: Sources */}
         <div className="p-4 sm:p-5 rounded-2xl glass-strong border border-[var(--border)] shadow-xs">
@@ -406,7 +406,7 @@ export default function DataHealthPage() {
         </div>
       </GlassPanel>
 
-      {/* Connected Feeds Table (Section 31 & 51) */}
+      {/* Connected Feeds Table */}
       <GlassPanel
         title={l('Ingested Data Sources & Provenance Registry', 'अंतर्ग्रहीत डेटा स्रोत एवं उद्गम रजिस्ट्री')}
         subtitle={l('Mandatory Section 51 classification: Public Aggregate, Demo Dataset, and Planned Government Feeds.', 'अनिवार्य धारा 51 वर्गीकरण: सार्वजनिक संकलन, डेमो डेटासेट और नियोजित सरकारी फ़ीड।')}

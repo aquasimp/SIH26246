@@ -269,7 +269,7 @@ export default function AlertsPage() {
               </div>
             </div>
 
-            {/* Alert Action Buttons (Section 22: Acknowledge, Investigate, Simulate, Export) */}
+            {/* Alert Action Buttons */}
             <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[var(--border)]">
               <div className="flex items-center gap-2">
                 {!alert.acknowledged ? (

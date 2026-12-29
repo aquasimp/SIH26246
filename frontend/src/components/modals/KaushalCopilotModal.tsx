@@ -233,7 +233,7 @@ export const KaushalCopilotModal: React.FC = () => {
               >
                 <p>{m.text}</p>
 
-                {/* Grounded Evidence Tag (Section 30) */}
+                {/* Grounded Evidence Tag */}
                 {m.source && (
                   <div className="mt-3 pt-2.5 border-t border-slate-200/60 dark:border-slate-700/60 text-[10px] text-slate-500 dark:text-slate-400 space-y-1 bg-slate-50/60 dark:bg-slate-900/60 p-2 rounded-xl">
                     <div className="flex items-center justify-between gap-2">

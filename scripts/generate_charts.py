@@ -5,9 +5,7 @@ import numpy as np
 # Output directory
 out_dir = os.path.dirname(os.path.abspath(__file__))
 
-# --------------------------------------------------------------------
 # Chart 1: Forecast Error WAPE % (Lower is better)
-# --------------------------------------------------------------------
 fig, ax = plt.subplots(figsize=(4.8, 3.6), dpi=200)
 fig.patch.set_facecolor('white')
 ax.set_facecolor('white')
@@ -56,9 +54,7 @@ plt.savefig(chart1_path, dpi=200, bbox_inches='tight')
 plt.close()
 print(f'Saved Chart 1: {chart1_path}')
 
-# --------------------------------------------------------------------
 # Chart 2: Interval Coverage & Accuracy % (Higher is better)
-# --------------------------------------------------------------------
 fig, ax = plt.subplots(figsize=(4.8, 3.6), dpi=200)
 fig.patch.set_facecolor('white')
 ax.set_facecolor('white')

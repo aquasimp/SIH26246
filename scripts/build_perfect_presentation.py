@@ -102,9 +102,7 @@ def set_simple_text(shape, text, font_size=11, bold=True, color=SLATE_DARK, alig
         if color:
             run.font.color.rgb = color
 
-# ==============================================================================
 # SLIDE 1: Title Slide (Official SIH 2026 Executive Standard)
-# ==============================================================================
 def build_slide_1(slide):
     print("Building Slide 1 (Title Slide)...")
     sh_title = find_shape(slide, "object 6")
@@ -132,9 +130,7 @@ def build_slide_1(slide):
     for dot_name in ["object 7", "object 8", "object 9", "object 10", "object 11", "object 12"]:
         remove_element(find_shape(slide, dot_name))
 
-# ==============================================================================
 # SLIDE 2: Proposed Solution & Technical Architecture
-# ==============================================================================
 def build_slide_2(slide):
     print("Building Slide 2 (Proposed Solution & Architecture)...")
     set_simple_text(find_shape(slide, "object 3"), "KaushalYuva", font_size=36, bold=True, color=NAVY, align=PP_ALIGN.CENTER)
@@ -179,9 +175,7 @@ def build_slide_2(slide):
 
     remove_element(find_shape(slide, "object 9"))
 
-# ==============================================================================
 # SLIDE 3: Technical Approach, Process Flow & Prototype Showcase
-# ==============================================================================
 def build_slide_3(slide):
     print("Building Slide 3 (Technical Approach & Prototype)...")
     set_simple_text(find_shape(slide, "object 10"), "Legacy Coderz", font_size=14, bold=True, color=SLATE_DARK)
@@ -324,9 +318,7 @@ def build_slide_3(slide):
     for d_name in ["object 23", "object 26", "object 27", "object 28", "object 29"]:
         remove_element(find_shape(slide, d_name))
 
-# ==============================================================================
 # SLIDE 4: Feasibility and Viability
-# ==============================================================================
 def build_slide_4(slide):
     print("Building Slide 4 (Feasibility and Viability)...")
     set_simple_text(find_shape(slide, "object 5"), "Legacy Coderz", font_size=14, bold=True, color=SLATE_DARK)
@@ -457,9 +449,7 @@ def build_slide_4(slide):
     roadmap_img_path = os.path.join(ASSETS_DIR, "roadmap_kaushalyuva.png")
     replace_pic_blob(roadmap_pic, roadmap_img_path)
 
-# ==============================================================================
 # SLIDE 5: Impact and Benefits
-# ==============================================================================
 def build_slide_5(slide):
     print("Building Slide 5 (Impact and Benefits)...")
     set_simple_text(find_shape(slide, "object 5"), "Legacy Coderz", font_size=14, bold=True, color=SLATE_DARK)
@@ -580,9 +570,7 @@ def build_slide_5(slide):
     for d_name in ["object 20", "object 21", "object 23", "object 24", "object 25", "object 26", "object 27", "object 28"]:
         remove_element(find_shape(slide, d_name))
 
-# ==============================================================================
 # SLIDE 6: Research, References & Comprehensive Comparison Table
-# ==============================================================================
 def build_slide_6(slide):
     print("Building Slide 6 (Research, References & Benchmark Table)...")
     set_simple_text(find_shape(slide, "object 5"), "Legacy Coderz", font_size=14, bold=True, color=SLATE_DARK)

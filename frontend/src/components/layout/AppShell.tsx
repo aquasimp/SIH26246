@@ -39,7 +39,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
 
   return (
     <div className="flex min-h-screen w-full relative">
-      {/* Left Liquid Glass Sidebar (hidden on mobile, rendered on desktop) */}
+      {/* Left sidebar (hidden on mobile, rendered on desktop) */}
       <Sidebar />
 
       {/* Main Workspace Area */}

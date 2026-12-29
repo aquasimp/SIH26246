@@ -70,7 +70,7 @@ export default function OccupationDetailPage({ params }: { params: Promise<{ nco
         </button>
       </div>
 
-      {/* Hero Occupation Header (Section 25) */}
+      {/* Hero Occupation Header */}
       <div className="p-6 sm:p-7 rounded-2xl liquid-glass-card hud-corner-card flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
           <div className="flex items-center gap-2 mb-2 flex-wrap">
@@ -106,7 +106,7 @@ export default function OccupationDetailPage({ params }: { params: Promise<{ nco
         </div>
       </div>
 
-      {/* 5 Core Top Metric Blocks (Section 25) */}
+      {/* 5 Core Top Metric Blocks */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
         {/* Metric 1: Current Demand */}
         <div className="p-4 rounded-xl liquid-glass-card">
@@ -174,7 +174,7 @@ export default function OccupationDetailPage({ params }: { params: Promise<{ nco
         </div>
       </div>
 
-      {/* Staged Labour Supply Funnel (Section 2 & 25) */}
+      {/* Staged Labour Supply Funnel */}
       <GlassPanel
         title={l('Staged Employable Labour Supply Pipeline', 'चरणबद्ध रोजगार योग्य श्रम आपूर्ति पाइपलाइन')}
         subtitle={l('MSDE Architecture: Preserving Training Seats → Enrolled → Certified → Available Labour → Effective Employable Supply.', 'MSDE वास्तुकला: प्रशिक्षण सीटें → नामांकित → प्रमाणित → उपलब्ध श्रम → प्रभावी रोजगार योग्य आपूर्ति।')}

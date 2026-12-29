@@ -177,7 +177,7 @@ export const ForecastChart: React.FC<ForecastChartProps> = ({
         </div>
       </div>
 
-      {/* SVG Chart Area with Liquid Glass container */}
+      {/* SVG Chart Area */}
       <div className="relative w-full overflow-hidden rounded-2xl glass-strong border border-slate-200/80 p-2 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9),0_4px_24px_-4px_rgba(15,23,42,0.05)]">
         <svg
           viewBox={`0 0 ${width} ${height}`}
@@ -384,7 +384,7 @@ export const ForecastChart: React.FC<ForecastChartProps> = ({
           })}
         </svg>
 
-        {/* Liquid Glass Interactive Tooltip Overlay */}
+        {/* Interactive tooltip overlay */}
         {hoverIndex !== null && activePoint && (
           <div
             className="absolute z-30 pointer-events-none p-3.5 rounded-2xl glass-strong border border-slate-200/80 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.95),0_12px_32px_-4px_rgba(15,23,42,0.12)] text-xs space-y-2 backdrop-blur-xl font-mono min-w-[220px]"

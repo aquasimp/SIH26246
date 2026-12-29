@@ -51,7 +51,7 @@ export default function QualificationsPage() {
 
       <FilterBar />
 
-      {/* Conceptual Flow Diagram Card (Section 26) */}
+      {/* Conceptual Flow Diagram Card */}
       <div className="p-5 rounded-3xl glass border border-[var(--border)] shadow-xs">
         <span className="text-[10px] font-extrabold text-[var(--brand)] uppercase tracking-widest block mb-3 font-mono">
           {l('End-to-End Competency Standardisation Architecture', 'एंड-टू-एंड योग्यता मानकीकरण वास्तुकला')}
@@ -124,7 +124,7 @@ export default function QualificationsPage() {
         </div>
       </div>
 
-      {/* Qualification Registry Table (Section 26) */}
+      {/* Qualification Registry Table */}
       <GlassPanel
         title={l('Active Qualification Packs & Alignment Coverage', 'सक्रिय योग्यता पैक और संरेखण कवरेज')}
         subtitle={l('Tracking curriculum relevance, candidate supply pipeline, and emerging skill adjustments.', 'पाठ्यक्रम प्रासंगिकता, उम्मीदवार आपूर्ति पाइपलाइन और उभरते कौशल समायोजन की ट्रैकिंग।')}

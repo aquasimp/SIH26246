@@ -127,7 +127,7 @@ export default function OverviewPage() {
       {/* Global Filter Bar */}
       <FilterBar />
 
-      {/* Unified 6-Column Metric Grid with Liquid Glass & Locked Baseline */}
+      {/* Unified 6-Column Metric Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 divide-y sm:divide-y-0 sm:divide-x divide-slate-200/80 dark:divide-slate-800 liquid-glass-card rounded-2xl overflow-hidden shadow-[inset_0_1px_0_0_rgba(255,255,255,0.95),0_4px_24px_-4px_rgba(15,23,42,0.05)]">
         <KpiCard
           label={l('Demand', 'मांग')}
